@@ -8,7 +8,7 @@ export default function ProfilePage() {
 
   return (
     <main className="card">
-      <h1>User details</h1>
+      <h1>User data</h1>
       <dl>
         <dt>Name</dt>
         <dd>{user.name}</dd>
