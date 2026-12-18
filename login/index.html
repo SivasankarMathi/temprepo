@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <form id="login-form" novalidate>
+      <h1>Sign in</h1>
+      <div class="field">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" aria-describedby="username-error">
+        <p id="username-error" class="error" hidden>Enter your username.</p>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-error">
+        <p id="password-error" class="error" hidden>Enter your password.</p>
+      </div>
+      <p id="form-error" class="error" role="alert" hidden>Invalid username or password</p>
+      <button type="submit">Sign in</button>
+    </form>
+    <p id="welcome" class="welcome" hidden></p>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>
