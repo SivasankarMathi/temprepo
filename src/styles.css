@@ -43,3 +43,6 @@ button:hover { background: #1d4ed8; }
 :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
 dt { font-weight: 600; margin-top: 0.75rem; }
 dd { margin: 0; }
+.help { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #e5e7eb; font-size: 0.875rem; }
+.help h2 { margin: 0 0 0.5rem; font-size: 1rem; }
+.help ul { margin: 0; padding-left: 1.25rem; }

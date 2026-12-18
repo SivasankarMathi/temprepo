@@ -62,6 +62,14 @@ export default function LoginPage() {
         {formError && <p role="alert" className="error">{formError}</p>}
         <button type="submit">Sign in</button>
       </form>
+      <section className="help" aria-labelledby="help-heading">
+        <h2 id="help-heading">Need help?</h2>
+        <ul>
+          <li>Demo account: username <code>demo</code>, password <code>password123</code>.</li>
+          <li>Both fields are required.</li>
+          <li>After signing in you will see your profile details.</li>
+        </ul>
+      </section>
     </main>
   );
 }
